@@ -13,7 +13,7 @@ This repository contains two distinct Artificial Neural Network (ANN) pipelines 
 *   `Deep.ipynb`: The Jupyter Notebook containing the regression model.
 *   `DateFruit_Dataset.csv`: The dataset used for the classification task.
 *   `powerplant_data.csv`: The dataset used for the regression task.
-*   `best_model.pth`: The saved PyTorch model weights from the regression training loop (generated after running).
+*   `best_model.pth`: The saved PyTorch model weights from the regression training loop (generated after running)
 
 ---
 
